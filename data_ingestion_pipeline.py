@@ -1,6 +1,5 @@
 """
 Automated Clinical Data Ingestion Pipeline
-Author: Clinical Data Analyst
 Purpose: Automate the acquisition of vendor data into BigQuery.
 """
 
@@ -40,4 +39,5 @@ def execute_pipeline():
             print(f"Error loading {table_name}: {e}")
 
 if __name__ == "__main__":
+
     execute_pipeline()
